@@ -12,6 +12,6 @@ mail me at my personal email (i haven't created my dev mail yet) advikdivekar@gm
 
 not a fun fact - i code in search of purpose.
 
-open to work in labs based on RL, ML, DL, NN, Inference, Interp
+open to work in labs based on RL, ML, DL, Inference, Interp
 
 ---

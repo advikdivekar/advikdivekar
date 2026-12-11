@@ -18,4 +18,4 @@ open to work in labs based on mech interp
 
 Articles:
 
-1. [The Wire That Says No](https://advikdivekar.github.io/article/)
+1. [Who Erased Li Wenliang?](https://advikdivekar.github.io/article/)

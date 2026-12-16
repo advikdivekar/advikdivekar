@@ -19,3 +19,4 @@ open to work in labs based on mech interp
 Articles:
 
 1. [Who Erased Li Wenliang?](https://advikdivekar.github.io/article/)
+2. [Qwen3.5-0.8B's Neurons Are Secretly Ranked](https://advikdivekar.github.io/qwen-neuron-order/)
